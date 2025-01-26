@@ -1,12 +1,13 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import {GlobeComponent} from './globe/globe.component'
-import {CommonModule } from '@angular/common'
+import {CommonModule } from '@angular/common';
+import {ThreeSceneComponent} from './components/three-scene/three-scene.component'
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,CommonModule,GlobeComponent],
+  imports: [RouterOutlet,CommonModule,ThreeSceneComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
+
 })
 export class AppComponent {
   title = 'angular-app';

@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { GlobeComponent } from './globe.component';
+import { ThreeSceneComponent } from './three-scene.component';
 
-describe('GlobeComponent', () => {
-  let component: GlobeComponent;
-  let fixture: ComponentFixture<GlobeComponent>;
+describe('ThreeSceneComponent', () => {
+  let component: ThreeSceneComponent;
+  let fixture: ComponentFixture<ThreeSceneComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [GlobeComponent]
+      imports: [ThreeSceneComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(GlobeComponent);
+    fixture = TestBed.createComponent(ThreeSceneComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
