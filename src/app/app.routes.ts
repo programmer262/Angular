@@ -1,3 +1,19 @@
 import { Routes } from '@angular/router';
+import {HomeComponent} from './components/home/home.component'
+import {CountriesComponent} from './components/countries/countries.component'
+import {CountryComponent} from './components/country/country.component'
+export const routes: Routes = [
+    {   path:'',
+        component: HomeComponent,
+        title:"Home"
+    },
 
-export const routes: Routes = [];
+    {   path:'countries/:id',
+        component: CountriesComponent,
+        title:"Countries"
+    },
+    {   path:'countries/country/:id',
+        component: CountryComponent,
+        title:"Country"
+    },
+];
