@@ -57,7 +57,7 @@ export class CountriesComponent implements OnInit {
     AOS.init({
       duration: 1000,
       offset: 200,
-      once: true
+      //once:true,
     });
   }
 scrollTo(fragment: string): any {
@@ -177,8 +177,8 @@ private initializeAnimation(selector:string): void {
         .add({
           targets: `${selector} .letter`,
           rotateY: [-90, 0],
-          duration: 1300,
-          delay: (el, i) => 45 * i
+          duration: 900,
+          delay: (el, i) => 20 * i
         })
      
     }

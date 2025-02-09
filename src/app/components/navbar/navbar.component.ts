@@ -8,4 +8,15 @@ import {RouterModule } from "@angular/router"
 })
 export class NavbarComponent {
 
+ngOnInit(){
+  let element:any|null  = document.querySelector('#search_but');
+  element.addEventListener("click",
+    function(){
+var search:any|null = document.querySelector('#search');
+let value:any|null = search.value;
+console.log(value)
+window.open("http://localhost:4200/search/"+value+'/','_self');
+});
+
+}
 }

@@ -67,6 +67,10 @@
             "production": {
               "buildTarget": "angular-app:build:production"
             },
+            "options":{
+              "host":"0.0.0.0",
+              "port":"4200"
+            },
             "development": {
               "buildTarget": "angular-app:build:development"
             }
